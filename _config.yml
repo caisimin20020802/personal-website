@@ -17,7 +17,7 @@ lang: cai-CN
 title: cai-simin 's personal website
 email:
 description: "cai-simin 's personal website"
-baseurl: # the optional subpath of your site, e.g. "/blog"
+baseurl: "/CaiSimin_personal_website" # the optional subpath of your site, e.g. "/blog"
 url: # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 author:
   name:
@@ -37,7 +37,7 @@ algolia:
 
 # Build settings
 markdown: kramdown
-theme: jekyll-theme-basically-basic
+# theme: jekyll-theme-basically-basic
 plugins: # previsously gems
   - jekyll-feed
   - jekyll-seo-tag
