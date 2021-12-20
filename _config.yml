@@ -15,19 +15,19 @@
 # in the templates via {{ site.myvariable }}.
 lang: zh-CN
 title: cai-simin 's personal website
-email: 2366960804@qq.com
-description: "cai-simin 's personal website"
+email:
+description: csm's website
 baseurl: "/CaiSimin_personal_website" # the optional subpath of your site, e.g. "/blog"
-url: # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+url: "http://cai-simin.gitee.io/caisimin_personal_website/" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 author:
   name: "Caisimin"
   twitter:
   picture:
 twitter_username:
-github_username: Cai-simin0802
-logo: # path of site logo, e.g. "/assets/images/logo.png"
-search: # true, false (default)
-search_full_content: false # true, false (default)
+github_username: "CaiSiMin0802"
+logo: "/assets/images/logo_head_portrait.jpg" # path of site logo, e.g. "/assets/images/logo.png"
+search: true #, false (default)
+search_full_content: true # true, false (default)
 search_provider: # lunr (default), algolia
 algolia:
   application_id: # YOUR_APPLICATION_ID
@@ -47,7 +47,7 @@ feed:
   path: atom.xml
 
 # Pagination - https://jekyllrb.com/docs/pagination/
-paginate: 10
+paginate: 3
 paginate_path: /page:num/
 
 # Exclude from processing.
@@ -83,3 +83,6 @@ defaults:
     values:
       layout: post
       read_time: true
+# 畅言评论
+changyan_appid: 'cyvgap5gk'
+changyan_conf: 'prod_b912e635ed3e250fb82d6acd7ed4c128'
