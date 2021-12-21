@@ -1,6 +1,6 @@
 ---
 title: "个人介绍"
-layout: about.md
+layout: about
 image:  assets/images/chatu1.jpg
 ---
 #### hi，我叫蔡思敏，是广州南方学院网络与新媒体专业的一名大二学生。欢迎来到我的jekyll网站，在这里我将分享一个初级网新人的学习笔记。
