@@ -1,9 +1,9 @@
 ---
-title: SVG笔记
+title: SVG制作
 layout: category
-permalink: /categories/SVG笔记/
-taxonomy: SVG笔记
+permalink: /categories/SVG制作/
+taxonomy: SVG制作
 image: assets/images/banner_svg.gif
 ---
 
-分类《SVG笔记》下的文章：
+分类《SVG制作》下的文章：
