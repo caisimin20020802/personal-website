@@ -14,7 +14,7 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 lang: zh-CN
-title: 欢迎登陆 CaiSimin 的小小星球
+title: 欢迎登陆蔡思敏的小小星球
 email:
 description: csm's website
 baseurl: "/CaiSimin_personal_website" # the optional subpath of your site, e.g. "/blog"
@@ -85,5 +85,5 @@ defaults:
       read_time: true
 
 # 添加畅言评论功能
-changyan_appid: 'cyuiXHhTr'
+changyan_appid: 'cyvP53cLb'
 changyan_conf: '51e86dde54ea532e0fcfcf1bcfb31528'
