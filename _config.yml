@@ -83,6 +83,7 @@ defaults:
     values:
       layout: post
       read_time: true
-# 畅言评论
-changyan_appid: 'cyvgap5gk'
-changyan_conf: 'prod_b912e635ed3e250fb82d6acd7ed4c128'
+
+# 添加畅言评论功能
+changyan_appid: 'cyuiXHhTr'
+changyan_conf: '51e86dde54ea532e0fcfcf1bcfb31528'
