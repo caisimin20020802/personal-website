@@ -14,7 +14,7 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 lang: zh-CN
-title: Cai-Simin_website
+title: 欢迎登陆 CaiSimin 的小小星球
 email:
 description: csm's website
 baseurl: "/CaiSimin_personal_website" # the optional subpath of your site, e.g. "/blog"
