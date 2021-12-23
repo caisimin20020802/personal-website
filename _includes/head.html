@@ -32,4 +32,93 @@
     {% endcomment %}
     {% include head-feed.html %}
   {% endif %}
+  <style>
+	  #crumbs ul li {
+	          float: left;
+	          list-style-type: none;
+	          border-left: 1px solid #f7e5ff;
+	          border-top: 1px solid #f7e5ff;
+	          border-bottom: 1px solid #f7e5ff;
+	          border-right: 1px solid #f7e5ff;
+	          display: block;
+	          float: left;
+	          height: 40px;
+	          width: 120px;
+	          background: transparent;
+	          text-align: center;
+	          position: relative;
+	          margin: 0 10px 0 0;
+	          font-size: 20px;
+	          text-decoration: none;
+	          color: black;
+	          line-height: 40px;
+	      }
+	#crumbs ul li:after {
+	        content: "";
+	        position: absolute;
+	        border-top: 1px solid #f7e5ff;
+	        border-right: 1px solid #f7e5ff;
+	        width: 29px;
+	        height: 29px;
+	        right: -15px;
+	        top: 5px;
+	        z-index: 5;
+	        transform: rotate(45deg);
+	        color: black;
+	        background: black;
+	    }
+	#crumbs ul li:before {
+	        content: "";
+	        position: absolute;
+	        border-top: 1px solid #f7e5ff;
+	        border-right: 1px solid #f7e5ff;
+	        width: 29px;
+	        height: 29px;
+	        left: -15px;
+	        top: 5px;
+	        transform: rotate(45deg);
+	        color: black;
+	        background: black;
+	    }
+	#crumbs ul li:first-child {
+	        border-top-left-radius: 20px;
+	        border-bottom-left-radius: 20px;
+	    }
+	    
+	    #crumbs ul li:first-child:before {
+	        display: none;
+	    }
+	    
+	    #crumbs ul li:last-child {
+	        /*padding-right: 60px;*/
+	        border-right: 1px solid #f7e5ff;
+	        border-top-right-radius: 20px;
+	        border-bottom-right-radius: 20px;
+	    }
+	    
+	    #crumbs ul li:last-child:after {
+	        display: none;
+	    }
+	    
+	    #crumbs ul li:hover {
+	        border-left: 1px solid #cebaf5;
+	        border-top: 1px solid #cebaf5;
+	        border-bottom: 1px solid #cebaf5;
+	    }
+	    
+	    #crumbs ul li:hover:after {
+	        border-right: 1px solid #cebaf5;
+	        border-top: 1px solid #cebaf5;
+	    }
+	    
+	    #crumbs ul li:hover:before {
+	        border-right: 1px solid #background-color: #FAACA8;
+background-image: linear-gradient(19deg, #FAACA8 0%, #DDD6F3 100%);
+	        border-top: 1px solid #cebaf5;
+	    }
+	    
+	    #crumbs ul li:hover:last-child {
+	        border-right: 1px solid #cebaf5;
+	    }	
+    </style>  
 </head>
