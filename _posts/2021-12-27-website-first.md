@@ -1,16 +1,17 @@
 ---
 title: "干货！网站风格大分享！"
-layout: page
+excerpt_separator: "<!--more-->"
 categories:
   - 网站设计
 tags:
   - website
 
 ---
-网站设计风格篇
-<!--more-->
 
 ---
+## 网站设计风格篇
+<!--more-->
+
 
 ### 关于网页设计
 ##### 网页设计是从网站的前台设计部分，网页设计质量高了，也就撑起了整个网站的风格。
