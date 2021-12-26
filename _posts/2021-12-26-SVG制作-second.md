@@ -1,6 +1,6 @@
 ---
 title: "天啊！你家的时钟怎么转得那么快？？？"
-layout: page
+excerpt_separator: "<!--more-->"
 categories:
   - SVG制作
 tags:
@@ -9,6 +9,8 @@ tags:
 
 ---
 ## SVG旋转变色篇
+
+---
 
 - 想知道如何实现的吗？
 - 很简单！只需要找到时针和分针的路径path，设置旋转的动画样式，将外圈的圆设置为变色的动画，便可以达成这样的效果啦~
@@ -46,7 +48,7 @@ tags:
 }
 
 ```
-- 快来试试吧！
+- 快来试试吧！触碰时钟开启效果~
 
 ---
 <svg t="1610522118241" class="clock" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="2554" width="50%" height="50%">
