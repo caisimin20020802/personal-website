@@ -25,10 +25,13 @@ categories:
 衬线体又可以根据衬线变化可以分成三类：
 
 1. 具有特定曲线衬线的「支架衬线体」（bracket serif）
+<br/>
 ![图片](https://gitee.com/cai-simin/CaiSimin_personal_website/raw/gh_page/assets/images/zhijiachenxianti.jpg)
 2. 连接处为细直线的「发丝衬线体」（hairline serif）
+<br/>
 ![图片](https://gitee.com/cai-simin/CaiSimin_personal_website/raw/gh_page/assets/images/fasixingchenxianti.jpg)
 3. 厚粗四角形的「板状衬线体」（slab serif）
+<br/>
 ![图片](https://gitee.com/cai-simin/CaiSimin_personal_website/raw/gh_page/assets/images/banzhuangchenxianti.jpg)
 
 ## 无衬线体
