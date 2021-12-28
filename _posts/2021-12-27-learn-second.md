@@ -4,6 +4,7 @@ excerpt_separator: "<!--more-->"
 categories:
   - 学习笔记
 tags:
+  - pages
   - 学习笔记
 
 ---
