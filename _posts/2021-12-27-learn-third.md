@@ -19,7 +19,11 @@ categories:
 2020年12月27日，我第一次跟着新班级参加了学院举办的“文传好青年颁奖典礼”。
 
 看着穿着正装的师兄师姐上台领奖，当时的我也被这种氛围所激励，悄悄许下了**明年想站上颁奖台**的心愿。
-
+<br />
+<br />
+![心愿](https://gitee.com/cai-simin/CaiSimin_personal_website/raw/gh_page/assets/images/xinyuan.jpg)
+<br />
+<br />
 时隔一年，心愿实现了。
 
 后来细想，20级网新奖学金的名额有34个，我的排名是第33位。我的学业成绩并没有那么好，全靠课外综测分在拉。
