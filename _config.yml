@@ -86,4 +86,4 @@ defaults:
 
 # 添加畅言评论功能
 changyan_appid: 'cyvP53cLb'
-changyan_conf: '51e86dde54ea532e0fcfcf1bcfb31528'
+changyan_conf: 'prod_6c054f5a57967a9c4bd53a095a09be3a'
