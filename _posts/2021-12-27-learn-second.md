@@ -3,16 +3,13 @@ title: "快来和我一起学习CSS过渡变形和动画吧~"
 excerpt_separator: "<!--more-->"
 categories:
   - 学习笔记
-tags:
-  - pages
-  - 学习笔记
 
 ---
 
 ---
 ## 我的学习笔记分享
 <!--more-->
----
+
 在这堂课中，我整理的学习笔记主要为以下几点：
 
 ## CSS3的三个主要代理
