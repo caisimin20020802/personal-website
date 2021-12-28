@@ -3,9 +3,6 @@ title: "新手必备色彩搭配指南~"
 excerpt_separator: "<!--more-->"
 categories:
   - 平面设计
-tags:
-  - pages
-  - design
 ---
 
 ---
