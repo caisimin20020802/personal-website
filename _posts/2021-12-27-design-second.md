@@ -4,6 +4,7 @@ excerpt_separator: "<!--more-->"
 categories:
   - 平面设计
 tags:
+  - pages
   - design
 ---
 
