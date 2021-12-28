@@ -15,7 +15,7 @@ categories:
 先来跟大家报个喜讯吧！我上榜了！拿到了三等奖奖学金！
 <br />
 <br />
-![光荣榜]{{ "assets/images/guangrongbang.png" | prepend: site.baseurl }} 
+![光荣榜](assets/images/guangrongbang.png) 
 <br />
 <br />
 这一天，离我正式转入**网络与新媒体专业**刚好满一整年。
