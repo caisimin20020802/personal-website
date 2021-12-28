@@ -3,8 +3,6 @@ title: "谈谈成为网新人的这一年吧"
 excerpt_separator: "<!--more-->"
 categories:
   - 学习笔记
-tags:
-  - 学习笔记
 
 ---
 
