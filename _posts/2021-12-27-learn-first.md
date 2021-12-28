@@ -3,8 +3,6 @@ title: 每个网新人都应该掌握的markdown语法！
 excerpt_separator: "<!--more-->"
 categories: 
      - 学习笔记
-tags:
-     - 学习笔记
 ---
 
 ---
