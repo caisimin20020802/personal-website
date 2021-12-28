@@ -13,11 +13,7 @@ categories:
 今天是2021年12月27日，学校贴出了奖学金光荣榜。
 
 先来跟大家报个喜讯吧！我上榜了！拿到了三等奖奖学金！
-<br />
-<br />
-![光荣榜](https://gitee.com/cai-simin/CaiSimin_personal_website/raw/gh_page/assets/images/guangrongbang.jpg) 
-<br />
-<br />
+
 这一天，离我正式转入**网络与新媒体专业**刚好满一整年。
 
 2020年12月27日，我第一次跟着新班级参加了学院举办的“文传好青年颁奖典礼”。
