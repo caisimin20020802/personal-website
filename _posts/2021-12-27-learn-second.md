@@ -11,42 +11,34 @@ categories:
 <!--more-->
 
 在这堂课中，我整理的学习笔记主要为以下几点：
-
 ## CSS3的三个主要代理
-1. 过渡(transition)
-2. 变形(transform)
-3. 动画(animation)
-### 事实上，只有过渡和动画是和运动相关的
-### 变形只是让我们去改变元素
-### 在制作优秀的动画效果时，它们三个都是不可或缺的
----
+#### 1. 过渡(transition)
+#### 2. 变形(transform)
+#### 3. 动画(animation)
+###### 事实上，只有过渡和动画是和运动相关的
+###### 变形只是让我们去改变元素
+###### 在制作优秀的动画效果时，它们三个都是不可或缺的
 
-一、过渡（transition）
-### 问题1：什么是CSS3过渡？
-- CSS3过渡是元素从一种样式逐渐改变为另一种的效果。
-- 在CSS3中，我们为了添加某种效果可以从一种样式转变到另一个的时候，无需使用Flash动画或JavaScript。
-
-### 问题2：如何编写CSS3过渡以及它的简写语法？
-#### CSS3过渡属性
-1.transition-property: 要 过 渡 的 CSS 属 性 的 名 字
-如 background-color 、 text-shadow或者all，all会过渡所有可以过渡的属性
-
-2.transition-duration: 定 义 过 渡 效 果 持 续 的 时 长， 用 秒 进 行 定 义
+### 一、过渡（transition）
+#### 问题1：什么是CSS3过渡？
+###### ① CSS3过渡是元素从一种样式逐渐改变为另一种的效果。
+###### ② 在CSS3中，我们为了添加某种效果可以从一种样式转变到另一个的时候，无需使用Flash动画或JavaScript。
+#### 问题2：如何编写CSS3过渡以及它的简写语法？
+##### CSS3过渡属性
+1. ##### transition-property: 要 过 渡 的 CSS 属 性 的 名 字
+ 如 background-color 、 text-shadow或者all，all会过渡所有可以过渡的属性
+2. ##### transition-duration: 定 义 过 渡 效 果 持 续 的 时 长， 用 秒 进 行 定 义
 例如 .3s、2s 或 1.5s
-
-3.transition-timing-function: 定 义 过 渡 期 间 的 速 度 变 化
+3. ##### transition-timing-function: 定 义 过 渡 期 间 的 速 度 变 化
 例如ease、linear、 ease-in、ease-out、ease-in-out或者cubic-bezier
-
-4.transition-delay: 可 选，用 于 定 义 过 渡 开 始 前 的 延 迟 时 间， 同 样 是 用 秒 进 行 定 义
-例如 .3s、2s 或 2.5s
-
-#### CSS3过渡的简写语法
-1.transition-property: all;
-2.transition-duration: 1s;
-3.transition-timing-function: ease;
-4.transition-delay: 0s;
-
-[ ] 注意：可以把这些独自声明的属性组合成一个简写版: transition: all 1s ease 0s;
+4. ##### transition-delay: 可 选，用 于 定 义 过 渡 开 始 前 的 延 迟 时 间， 同 样 是 用 秒 进 行 定 义
+例如 .3s、2s 或 2.5s 
+##### CSS3过渡的简写语法
+* transition-property: all; 
+* transition-duration: 1s; 
+* transition-timing-function: ease; 
+* transition-delay: 0s; 
+> 注意：可以把这些独自声明的属性组合成一个简写版: transition: all 1s ease 0s; 
 
 ---
 ### 二、变形(transform)
@@ -195,4 +187,3 @@ div:hover {
 上面代码中的0% 和 100%的百分号都不能省略，0%可以由from代替，100%可以由to代替。
 
 要让changeColor动画有效果，就必须要通过CSS3animation属性来调用它。
-
