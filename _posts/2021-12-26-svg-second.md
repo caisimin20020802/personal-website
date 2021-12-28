@@ -1,5 +1,6 @@
 ---
 title: "天啊！你家的时钟怎么转得那么快？？？"
+excerpt_separator: <!--more-->
 layout: page
 categories:
   - SVG制作
