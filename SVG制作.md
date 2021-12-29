@@ -1,7 +1,7 @@
 ---
 title: svg制作
 layout: tags
-permalink: /tags/SVG制作/
+permalink: /tag/SVG制作/
 taxonomy: SVG制作
 image: assets/images/banner_svg.gif
 ---
